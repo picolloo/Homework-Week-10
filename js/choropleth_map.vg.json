@@ -1,7 +1,7 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": "Floods in Malaysia (2000 - 2024)",
-  "width": 800,
+  "width": 900,
   "height": 400,
   "projection": {
     "type": "mercator",
